@@ -22,6 +22,25 @@ class TaskController extends BaseController
     {
         return view('tasks/form');
     }
+    public function edit($id)
+    {
+        $data['task'] = $this->taskModel->find($id);
+        return view('tasks/edit', $data);
+    }
+    public function update($id)
+    {
+        $this->taskModel->update($id, [
+            'title' => $this->request->getPost('title'),
+            'description' => $this->request->getPost('description'),
+            'date_final' => $this->request->getPost('date_final'),
+        ]);
+        return redirect()->to('/');
+    }   
+    public function delete($id)
+    {
+        $this->taskModel->delete($id);
+        return redirect()->to('/');
+    }   
 
     public function store()
     {

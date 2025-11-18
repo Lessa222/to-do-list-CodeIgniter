@@ -206,6 +206,7 @@
     <div class="menu">
         <ul>
             <li><a href="<?=base_url('tasks/create')?>">Ajouter une nouvelle tache</a></li>
+            <li><a href="<?=base_url('/')?>">accueil</a></li>
         </ul>
         <ul>
             <li>To Do List </li>
@@ -222,7 +223,7 @@
 </header>
 
 <!-- CONTENT -->
-
+<center>
 
     <?= $this->renderSection('content') ?>
 
@@ -232,7 +233,7 @@
     <?= $this->renderSection('content2') ?>
 
 </div>
-
+</center>
 <!-- FOOTER: DEBUG INFO + COPYRIGHTS -->
 
 <footer>

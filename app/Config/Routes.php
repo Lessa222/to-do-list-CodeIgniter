@@ -7,4 +7,7 @@ use CodeIgniter\Router\RouteCollection;
  */
 $routes->get('/', 'TaskController::index');
 $routes->get('/tasks/create', 'TaskController::create');
-$routes->post('/tasks/store', 'TaskController::store');
+$routes->post('/task/store', 'TaskController::store');
+$routes->get('/tasks/edit/(:num)', 'TaskController::edit/$1');
+$routes->post('/tasks/update/(:num)', 'TaskController::update/$1');
+$routes->get('/tasks/delete/(:num)', 'TaskController::delete/$1');

@@ -6,11 +6,12 @@
 <?= $this->endSection() ?>
 <?= $this->section('content2') ?>
     <form action="<?=base_url('task/store')?>" method="post" >
-        <label for="">nom</label><br>
+        <br><label for="">nom</label>
         <input type="text" name="title">
-        <label for="">desription</label><br>
+        <br><label for="">desription</label>
         <input type="text" name="description" >
-        <label for="">deadline</label><br>
+        <br><label for="">deadline</label>
         <input type="date" name="date_final" >
+        <br><input type="submit" value="Enregistrer">
     </form>
 <?= $this->endSection() ?>
